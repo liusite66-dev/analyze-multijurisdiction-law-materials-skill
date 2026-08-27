@@ -1,0 +1,4 @@
+interface:
+  display_name: "多法域比较法材料分析"
+  short_description: "对齐多国法律材料并生成可追溯比较报告"
+  default_prompt: "使用 $analyze-multijurisdiction-law-materials-skill 对这批多国法律材料按同一制度进行比较。"

@@ -1,0 +1,1 @@
+EU example rule: a controller may transfer personal data to a third country only where the required safeguards apply. The controller shall inform the data subject and implement appropriate technical and organisational measures.
